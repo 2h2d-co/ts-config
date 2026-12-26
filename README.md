@@ -5,7 +5,7 @@ Shared TypeScript compiler policy for 2h2d repositories.
 ## Install
 
 ```bash
-npm install --save-dev --save-exact @2h2d/ts-config typescript@7.0.2
+npm install --save-dev --save-exact @2h2d/ts-config typescript@7.1.2
 ```
 
 ## Use
