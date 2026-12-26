@@ -1,6 +1,6 @@
 {
   "name": "@2h2d/ts-config",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "description": "Shared TypeScript compiler configuration for 2h2d repositories",
   "homepage": "https://github.com/2h2d-co/ts-config#readme",
   "bugs": {
